@@ -1,0 +1,28 @@
+### Create
+POST http://localhost:8080/todos
+Content-Type: application/json
+
+{
+  "name": "TODO",
+  "description": "DESCRIPTION",
+  "accomplished": false,
+  "priority": 1
+}
+
+### List
+GET http://localhost:8080/todos
+
+### Update
+PUT http://localhost:8080/todos
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "UPDATED TODO",
+  "description": "UPDATED DESCRIPTION",
+  "accomplished": true,
+  "priority": 2
+}
+
+### Delete
+DELETE http://localhost:8080/todos/1
